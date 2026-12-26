@@ -1,0 +1,21 @@
+{
+  "source_dir": "ART/Pink_Monster/Pink_Monster",
+  "content_root": "/Game/Art/Characters/PinkMonster",
+  "cell_size": 32,
+  "pixels_per_unit": 1.0,
+  "static": { "name": "Static", "file": "Pink_Monster.png" },
+  "animations": [
+    { "name": "Idle",       "file": "Pink_Monster_Idle_4.png",        "frames": 4, "fps": 6 },
+    { "name": "Walk",       "file": "Pink_Monster_Walk_6.png",        "frames": 6, "fps": 10 },
+    { "name": "Run",        "file": "Pink_Monster_Run_6.png",         "frames": 6, "fps": 12 },
+    { "name": "Jump",       "file": "Pink_Monster_Jump_8.png",        "frames": 8, "fps": 10 },
+    { "name": "Climb",      "file": "Pink_Monster_Climb_4.png",       "frames": 4, "fps": 8 },
+    { "name": "Push",       "file": "Pink_Monster_Push_6.png",        "frames": 6, "fps": 8 },
+    { "name": "Throw",      "file": "Pink_Monster_Throw_4.png",       "frames": 4, "fps": 10 },
+    { "name": "Attack1",    "file": "Pink_Monster_Attack1_4.png",     "frames": 4, "fps": 10 },
+    { "name": "Attack2",    "file": "Pink_Monster_Attack2_6.png",     "frames": 6, "fps": 12 },
+    { "name": "WalkAttack", "file": "Pink_Monster_Walk+Attack_6.png", "frames": 6, "fps": 10 },
+    { "name": "Hurt",       "file": "Pink_Monster_Hurt_4.png",        "frames": 4, "fps": 10 },
+    { "name": "Death",      "file": "Pink_Monster_Death_8.png",       "frames": 8, "fps": 8 }
+  ]
+}
